@@ -289,20 +289,21 @@ extension Mystery {
         Mystery(
             number: "First",
             title: "The Agony in the Garden",
-            virtue: "Conformity to God’s will",
+            virtue: "Conformity to God’s Will",
             body: [
-                "Jesus knows every blow, every wound, and the agony of the cross that lie ahead. Overwhelmed with sorrow, He prays that the cup might pass from Him, yet with perfect love He accepts the Father's will. In that lonely garden, He willingly takes upon Himself the burden of our sins, preparing to give His life so that we might be saved.",
-                "I imagine Jesus kneeling in the silence of the garden, choosing obedience over fear and love over escape. That same courage is offered to us. Though we pray for our suffering to pass, God never leaves us alone. As He sent an angel to strengthen His Son, He sends us His grace, giving us the strength to carry our crosses with hope and trust.",
+                "Jesus knows every blow, every wound, and the agony of the cross that lies ahead. Overwhelmed with sorrow, He prays that the cup might pass from Him, yet with perfect love He accepts the Father's will. In that lonely garden, He willingly takes upon Himself the burden of our sins, preparing to give His life so that we might be saved.",
+                "I imagine Jesus kneeling in the silence of the garden, choosing obedience over fear and love over escape. That same courage is offered to us through prayer. God is always with us. As He sent an angel to strengthen His Son, He sends us His grace, giving us the strength to carry our crosses with hope and trust.",
             ],
             prayer: "I pray for the courage to conform to God’s will especially when it may be difficult."
         ),
         Mystery(
             number: "Second",
             title: "The Scourging at the Pillar",
-            virtue: "Mortification / Forgiveness of Sins",
+            virtue: "Mortification of Sins",
             body: [
-                "Jesus is mercilessly scourged, His body ripped apart by a punishment meant to leave Him barely alive. Though He is without sin, He willingly endures every wound for our salvation. With each lash, His precious blood is poured out for the world. Standing nearby, Mary watches the Son she cradled as an infant suffer beyond words, powerless to stop the violence but unwavering in her love.",
-                "I imagine the unbearable sorrow Mary felt as she watched her precious Son suffer. Every mother's instinct would have been to rush to His side and protect Him, yet she remained in steadfast love, trusting in God's plan even as her heart was breaking."
+                "Jesus is mercilessly whipped. A torture meant to leave Him barely alive. Though He is without sin, He willingly endures every wound for our salvation. With each lash, His precious blood is poured out for the world. Standing nearby, Mary watches the Son she cradled as an infant suffer beyond words, powerless to stop the violence but unwavering in her love.",
+                "I imagine the unbearable pain of His flesh. I imagine His immeasurable love for us.",
+                "I imagine the sorrow Mary felt as she watched her precious Son suffer. Fighting every mother's instinct to rush to His side and protect Him, yet she remained steadfast, trusting in God's plan even as her heart was breaking."
             ],
             prayer: "I pray for forgiveness for my sins, the sins that contributed to the torture of my Lord."
         ),
@@ -311,31 +312,32 @@ extension Mystery {
             title: "The Crowning with Thorns",
             virtue: "Moral Courage",
             body: [
-                "Jesus is stripped, clothed in a scarlet robe, and crowned with piercing thorns. Soldiers mock Him, spit upon Him, and bow in cruel jest before the King they do not recognize. The crowd demands His crucifixion, though He has done no wrong. Jesus remains silent,not out of weakness, but out of perfect love. He endures every insult and every wound, choosing mercy over vengeance so that we might know the depths of God's love.",
+                "Jesus is stripped, clothed in a scarlet robe, and crowned with piercing thorns. Soldiers mock Him, spit upon Him, and cruelly bow before the King they do not recognize. The crowd demands His crucifixion, though He has done no wrong. Jesus remains silent, not out of weakness, but out of perfect love.",
+                "He endures every insult and every wound, choosing mercy over vengeance so that we might know the depths of God's love.",
                 "I imagine the heartbreak Jesus experienced as the very people He came to redeem mocked, rejected, and condemned Him. He saw beyond their hatred to their wounded hearts, and even in that moment, His love for them remained steadfast."
             ],
-            prayer: "I pray for courage to defend God’s truth and strength to withstand the criticism and hatred of others."
+            prayer: "I pray for courage to defend God’s truth and the strength to withstand the criticism and hatred of others."
         ),
         Mystery(
             number: "Fourth",
             title: "The Carrying of the Cross",
             virtue: "Patience",
             body: [
-                "Bruised, bloodied, and weakened from His torture, Jesus shoulders the cross that will become the instrument of His death. Every painful step is met with ridicule, scorn, and rejection from the very people He came to save. Though His body falters beneath its crushing weight, His love never does. He continues forward, carrying not only the cross, but the burden of our salvation.",
-                "I imagine the crushing weight of the cross upon Jesus' shoulders and the rough wood rubbing against the open wounds left by the scourging. I imagine His burning thirst, His aching hunger, the relentless heat of the day, and His body trembling with exhaustion. Every step is an act of unimaginable love, as He willingly continues toward Calvary for our salvation.",
+                "Bruised, bloodied, and weakened from His torture, Jesus shoulders the cross that will become the instrument of His death. Every painful step is met with ridicule, scorn, and rejection from the very people He came to save. Though His body falters beneath the cross's crushing weight, His love never does. He continues forward, carrying not only the cross, but the burden of our salvation.",
+                "I imagine the crushing weight upon His shoulders; the rough wood rubbing against His open wounds left by the scourging. I imagine His body trembling with exhaustion and pain. Every step is an act of unimaginable love, as He willingly continues toward Calvary for our salvation.",
                 "I imagine the silent exchange between Jesus and Mary as they looked upon one another. No words could ease her grief or lessen His pain. Yet together they entrusted themselves to the Father's will. Jesus patiently embraced His suffering so that we might receive the gift of eternal life."
             ],
-            prayer: "I pray for forgiveness, knowing my sins add to the weight of that Cross. I pray for patience in my own times of difficulty."
+            prayer: "I pray for the patience to see God's will in my own times of difficulty."
         ),
         Mystery(
             number: "Fifth",
             title: "The Crucifixion",
             virtue: "Salvation",
             body: [
-                "Jesus reaches Calvary and is nailed to the cross. Suspended between heaven and earth, He endures the agony of a slow and painful death, offering His life for the salvation of the world. At the foot of the cross stand those who love Him most,His mother Mary, her sister, Mary the wife of Clopas, Mary Magdalene, and the beloved disciple John. Though her heart is pierced with unimaginable sorrow, Mary does not turn away. She remains beside her Son until His final breath, a quiet witness to unwavering faith, steadfast love, and extraordinary courage.",
-                "I imagine her heartache. In his words to Mary, ***\"Woman, behold, your son***\" all of us are entrusted to her love."
+                "Jesus reaches Calvary and is nailed to the cross. Suspended between heaven and earth, He endures the agony of a slow and painful death, offering His life for the salvation of the world. At the foot of the cross stand those who love Him most, His mother Mary, Mary Magdalene, Mary (the wife of Clopas), and His beloved apostle John. Though her heart is pierced with unimaginable sorrow, Mary does not turn away. She remains beside her Son until His final breath, a quiet witness to unwavering faith, steadfast love, and extraordinary courage.",
+                "I imagine his mother's heartache. In his words to Mary, ***\"Woman, behold, your son***\" all of us are entrusted to her love."
             ],
-            prayer: "I pray in thanksgiving for Christ’s suffering and sacrifice so that I may be saved."
+            prayer: "I pray in thanksgiving for Christ’s suffering and sacrifice so that I may know eternal rest."
         )
     ]
 

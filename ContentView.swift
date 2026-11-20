@@ -8,8 +8,9 @@ struct ContentView: View {
     @State private var activeMystery: MysteryType? = nil
     @State private var resumePage: Int = 0
     @State private var showAllMysteries = false
-    @State private var showReminderSettings = false
+    @State private var showSettings = false
     @StateObject private var progress = RosaryProgress.shared
+    let termsAcceptedAt: Date
     let today = todaysMysteryType()
     private let homeAccent = Color(red: 0.533, green: 0.667, blue: 0.800)
 
@@ -29,8 +30,8 @@ struct ContentView: View {
         .sheet(isPresented: $showAllMysteries) {
             mysteryPicker
         }
-        .sheet(isPresented: $showReminderSettings) {
-            DailyReminderSettingsView(accentColor: homeAccent)
+        .sheet(isPresented: $showSettings) {
+            DailyReminderSettingsView(accentColor: homeAccent, termsAcceptedAt: termsAcceptedAt)
         }
     }
 
@@ -138,13 +139,13 @@ struct ContentView: View {
                     .padding(.horizontal, 24)
 
                     Button(action: {
-                        showReminderSettings = true
+                        showSettings = true
                     }) {
                         HStack(spacing: 9) {
                             Image(systemName: "gearshape")
                                 .font(.system(size: 24, weight: .regular))
 
-                            Text("Set Notifications")
+                            Text("Settings")
                                 .font(.custom("Georgia-Italic", size: 17))
                         }
                         .foregroundColor(homeAccent)
@@ -156,7 +157,7 @@ struct ContentView: View {
                     .padding(.top, 22)
                     .padding(.horizontal, 24)
                     .padding(.bottom, 42)
-                    .accessibilityLabel("Set notifications")
+                    .accessibilityLabel("Settings")
                 }
             }
         }
@@ -343,7 +344,9 @@ private struct DailyReminderSettingsView: View {
     @AppStorage("dailyRosaryReminderMinute") private var reminderMinute = 0
 
     let accentColor: Color
+    let termsAcceptedAt: Date
 
+    @State private var showTerms = false
     @State private var selectedTime = Date()
     @State private var pendingEnabled = false
     @State private var statusMessage: String?
@@ -413,6 +416,8 @@ private struct DailyReminderSettingsView: View {
                         .lineSpacing(4)
                 }
 
+                termsButton
+
                 Spacer()
 
                 Button(action: saveReminder) {
@@ -433,10 +438,38 @@ private struct DailyReminderSettingsView: View {
             .padding(.top, 32)
             .padding(.bottom, 30)
         }
+        .sheet(isPresented: $showTerms) {
+            TermsAndConditionsView(mode: .review(acceptedAt: termsAcceptedAt))
+        }
         .onAppear {
             pendingEnabled = reminderEnabled
             selectedTime = storedReminderDate
         }
+    }
+
+    private var termsButton: some View {
+        Button {
+            showTerms = true
+        } label: {
+            HStack {
+                Text("Terms and Conditions")
+                    .font(.system(size: 15, weight: .regular))
+                Spacer()
+                Image(systemName: "arrow.right")
+                    .font(.system(size: 15, weight: .regular))
+                    .accessibilityHidden(true)
+            }
+            .foregroundColor(accentColor)
+            .padding(.horizontal, 18)
+            .padding(.vertical, 13)
+            .background(panelColor)
+            .overlay(
+                RoundedRectangle(cornerRadius: 8)
+                    .stroke(accentColor.opacity(0.45), lineWidth: 1)
+            )
+            .clipShape(RoundedRectangle(cornerRadius: 8))
+        }
+        .buttonStyle(PlainButtonStyle())
     }
 
     private var storedReminderDate: Date {
@@ -633,5 +666,5 @@ private struct WrappingInlineLayout: Layout {
 }
 
 #Preview {
-    ContentView()
+    ContentView(termsAcceptedAt: .now)
 }

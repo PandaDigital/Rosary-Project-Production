@@ -11,13 +11,14 @@ struct HolyRosaryApp: App {
 
     var body: some Scene {
         WindowGroup {
-            if termsAcknowledged {
-                ContentView()
+            if termsAcknowledged,
+               let acceptedAt = TermsAcknowledgementStore.date(from: termsAcknowledgedAt) {
+                ContentView(termsAcceptedAt: acceptedAt)
             } else {
-                TermsAcknowledgementView {
+                TermsAndConditionsView(mode: .accept {
                     termsAcknowledgedAt = TermsAcknowledgementStore.timestampString(for: Date())
                     termsAcknowledged = true
-                }
+                })
             }
         }
     }
@@ -30,11 +31,21 @@ private enum TermsAcknowledgementStore {
     static func timestampString(for date: Date) -> String {
         ISO8601DateFormatter().string(from: date)
     }
+
+    static func date(from timestamp: String) -> Date? {
+        ISO8601DateFormatter().date(from: timestamp)
+    }
 }
 
-private struct TermsAcknowledgementView: View {
-    let onAcknowledge: () -> Void
+struct TermsAndConditionsView: View {
+    enum Mode {
+        case accept(() -> Void)
+        case review(acceptedAt: Date)
+    }
 
+    let mode: Mode
+
+    @Environment(\.dismiss) private var dismiss
     @State private var hasCheckedAcknowledgement = false
 
     private let accentColor = Color(red: 0.533, green: 0.667, blue: 0.800)
@@ -66,29 +77,65 @@ private struct TermsAcknowledgementView: View {
                     termsPanel
                         .padding(.bottom, 22)
 
-                    acknowledgementToggle
-                        .padding(.bottom, 20)
+                    switch mode {
+                    case .accept(let onAccept):
+                        acknowledgementToggle
+                            .padding(.bottom, 20)
 
-                    Button(action: onAcknowledge) {
-                        Text("Accept and Continue")
-                            .font(.system(size: 15, weight: .regular))
-                            .foregroundColor(hasCheckedAcknowledgement ? accentColor : mutedTextColor)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 13)
-                            .background(Color.clear)
-                            .overlay(
-                                RoundedRectangle(cornerRadius: 8)
-                                    .stroke(hasCheckedAcknowledgement ? accentColor : mutedTextColor.opacity(0.55), lineWidth: 1.2)
-                            )
+                        actionButton("Accept and Continue", isEnabled: hasCheckedAcknowledgement, action: onAccept)
+                            .accessibilityHint("Requires checking the acknowledgement box first.")
+                    case .review(let acceptedAt):
+                        acceptancePanel(acceptedAt: acceptedAt)
+                            .padding(.bottom, 20)
+
+                        actionButton("Close") {
+                            dismiss()
+                        }
                     }
-                    .buttonStyle(PlainButtonStyle())
-                    .disabled(!hasCheckedAcknowledgement)
-                    .accessibilityHint("Requires checking the acknowledgement box first.")
-                    .padding(.bottom, 36)
                 }
                 .padding(.horizontal, 24)
             }
         }
+    }
+
+    private func acceptancePanel(acceptedAt: Date) -> some View {
+        VStack(alignment: .leading, spacing: 5) {
+            sectionHeading("Terms Accepted")
+
+            Text(acceptedAt.formatted(date: .long, time: .shortened))
+                .font(.system(size: 15, weight: .light))
+                .foregroundColor(textColor)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(18)
+        .background(panelColor)
+        .overlay(
+            RoundedRectangle(cornerRadius: 8)
+                .stroke(accentColor.opacity(0.35), lineWidth: 1)
+        )
+        .clipShape(RoundedRectangle(cornerRadius: 8))
+    }
+
+    private func actionButton(
+        _ title: LocalizedStringKey,
+        isEnabled: Bool = true,
+        action: @escaping () -> Void
+    ) -> some View {
+        Button(action: action) {
+            Text(title)
+                .font(.system(size: 15, weight: .regular))
+                .foregroundColor(isEnabled ? accentColor : mutedTextColor)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 13)
+                .background(Color.clear)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 8)
+                        .stroke(isEnabled ? accentColor : mutedTextColor.opacity(0.55), lineWidth: 1.2)
+                )
+        }
+        .buttonStyle(PlainButtonStyle())
+        .disabled(!isEnabled)
+        .padding(.bottom, 36)
     }
 
     private var termsPanel: some View {
@@ -129,17 +176,21 @@ private struct TermsAcknowledgementView: View {
 
     private func termsSection(title: String, body: String) -> some View {
         VStack(alignment: .leading, spacing: 5) {
-            Text(title)
-                .font(.system(size: 11, weight: .bold))
-                .kerning(1.4)
-                .textCase(.uppercase)
-                .foregroundColor(accentColor)
+            sectionHeading(title)
 
             Text(body)
                 .font(.system(size: 14, weight: .light))
                 .foregroundColor(secondaryTextColor)
                 .lineSpacing(4)
         }
+    }
+
+    private func sectionHeading(_ title: String) -> some View {
+        Text(title)
+            .font(.system(size: 11, weight: .bold))
+            .kerning(1.4)
+            .textCase(.uppercase)
+            .foregroundColor(accentColor)
     }
 
     private var acknowledgementToggle: some View {
