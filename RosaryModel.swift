@@ -110,9 +110,13 @@ enum MysteryType: String, CaseIterable, Identifiable {
 
 // MARK: - Day Logic
 
-func todaysMysteryType() -> MysteryType {
-    let calendar = Calendar.current
-    let today    = Date()
+func todaysMysteryType(on today: Date = Date(), calendar: Calendar = .current) -> MysteryType {
+    var gregorian = Calendar(identifier: .gregorian)
+    gregorian.timeZone = calendar.timeZone
+    let feastDate = gregorian.dateComponents([.month, .day], from: today)
+    if (feastDate.month == 3 && feastDate.day == 19) || (feastDate.month == 5 && feastDate.day == 1) {
+        return .stJoseph
+    }
 
     let month = calendar.component(.month, from: today)
     let day   = calendar.component(.day,   from: today)

@@ -225,9 +225,9 @@ struct ContentView: View {
     private var visibleMysteries: [MysteryType] {
         MysteryType.allCases.filter { mystery in
             switch mystery {
-            case .advent, .christmas:
+            case .advent, .christmas, .stJoseph:
                 return mystery == today
-            case .stJoseph, .adoration:
+            case .adoration:
                 return false
             default:
                 return true
