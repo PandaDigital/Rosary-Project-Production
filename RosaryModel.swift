@@ -184,8 +184,8 @@ extension Mystery {
             title: "The Resurrection",
             virtue: "Faith",
             body: [
-                "Jesus fulfilled the promise of his resurrection by conquering death and opening the way to eternal life. An angel greeted the women who had come to his tomb to prepare his body, and informed them that Jesus was no longer there. As they left the tomb, Jesus himself appeared to them and instructed them to deliver the news of his Resurrection to his disciples.",
-                "I imagine the wonder and happiness they felt when they see Jesus once again. That wonderful moment when Mary and the disciples learn that Jesus is alive and when they can touch and talk to him again."
+                "On the third day, Jesus fulfilled the promise of the Resurrection by conquering death and opening the way to eternal life. On the Sunday after the Crucifixion, Jesus's disciples arrived at the tomb to anoint his body, but instead found an angel who told them, *\"He is risen.\"* From this moment on, Jesus appeared to his closest followers and instructed them to deliver the news of his Resurrection to the world.",
+                "I imagine the wonder and happiness the apostles felt when Jesus came to them, risen from the dead. The initial disbelief at seeing Him alive and in the flesh. The joy and elation of their comprehension that the Son of God had conquered Death. And that wonderful moment when Mary sees and holds her Son again."
             ],
             prayer: "I pray for faith that I too may one day be with Jesus."
         ),
@@ -194,8 +194,9 @@ extension Mystery {
             title: "The Ascension",
             virtue: "Hope",
             body: [
-                "Before returning to Heaven, Jesus tells his disciples to go and spread the Good News of God's love for us. He tells them that he will be with them forever.",
-                "I imagine the disciples watching in wonderment as Jesus ascends into Heaven, their hearts filled with both hope and uncertainty."
+                "For forty days, our Lord stayed with the apostles. He prayed, cooked, ate, and spoke to them of the Kingdom of Heaven. He had conquered death. He tells them to go and spread the Good News of His Resurrection and of God's love for us. ",
+                "And then, in front of them, He ascended into heaven.",
+                "I imagine the disciples watching in wonderment and awe as Jesus bodily ascends into Heaven. In that moment, their hearts were filled with joy, hope, and uncertainty, but their spirits were committed to evangelizing the world. "
             ],
             prayer: "I pray for hope when I don’t know the way forward or when times seem dark."
         ),
@@ -204,8 +205,9 @@ extension Mystery {
             title: "The Descent of the Holy Spirit",
             virtue: "Wisdom",
             body: [
-                "Mary and the apostles were hiding in the upper room, afraid and uncertain about what lay ahead. Then the Holy Spirit, the Advocate Jesus had promised, came upon them and filled them with the seven gifts of the Holy Spirit that they would need to proclaim the Good News of Jesus Christ.",
-                "I imagine the joy the apostles felt when they came to understand Jesus's teachings about the Father and the Kingdom of Heaven. I imagine their wonder when they understood the importance of their mission to evangelize the world."
+                "For ten days Mary and the Apostles hid in the upper room, praying and waiting for the messenger that Jesus said he would send. At first, the waiting was easy, as our Lord had filled them with hope and promise. After a few days, everyone except our Blessed Mother began to worry and grow anxious. Soon after, fear and uncertainty about what lay ahead set in.",
+                "But when the day of Pentecost came, a rushing wind sounded, and tongues of fire appeared. The Holy Spirit, the Advocate Jesus had promised, came upon them and filled them so they might ***\"Go into all the world and preach the gospel to the whole creation.***\"",
+                "I imagine the wonderment each apostle felt as they could speak in other languages, knowing they could now spread the good news to all mankind.  I imagine the elation they felt as they came to understand Jesus's teachings about the Father and the Kingdom of Heaven, and their wonder as they understood the importance of their mission to evangelize the world. "
             ],
             prayer: "I pray that the Holy Spirit fills me with the wisdom and wonder of the Good News of Jesus Christ."
         ),
@@ -214,8 +216,8 @@ extension Mystery {
             title: "The Assumption",
             virtue: "Devotion to Mary",
             body: [
-                "Mary is welcomed into Heaven and united with Jesus in glory. From her rightful place beside her Son, she continues to intercede and guide the faithful through prayer.",
-                "I imagine her joy she at being reunited with her son and fully sharing in God's presence. I imagine her great peace, happiness, and fulfillment after a lifetime of faith and devotion."
+                "When Mary's time on earth had come to an end, she is assumed into heaven, body and soul. She is welcomed into Heaven and united with Jesus in glory. From her rightful place beside her Son, she continues to intercede and guide the faithful through prayer.",
+                "I imagine her happiness at being reunited with her Son and fully sharing in God's presence. I imagine her great peace, happiness, and fulfillment after a lifetime of faith and devotion."
             ],
             prayer: "I pray for Mary's intercession in growing closer to Jesus. She will keep pointing the way toward her Son."
         ),
@@ -383,7 +385,7 @@ extension Mystery {
             title: "The Transfiguration",
             virtue: "Desire for Holiness",
             body: [
-                "Peter, James and John accompany Jesus up Mount Tabor where Jesus is transformed before them in glorious light and Moses and Elijah appear. Peter desires to build tents for them so they may stay. God again proclaims pleasure in Jesus, his beloved Son and tells them to listen to him.",
+                "Peter, James and John accompany Jesus up Mount Tabor where Jesus is transformed before them in glorious light and Moses and Elijah appear. Peter desires to build tents for them so they may stay. God again proclaims pleasure in Jesus, his beloved Son and tells them to listen to Him.",
                 "I imagine the disciples seeing Jesus with the prophets of the past and hearing God’s voice. They received a beautiful gift from God and comforting words from Jesus to not be afraid."
             ],
             prayer: "I pray for the desire to spend time with Christ thinking about his message and striving for holiness."
